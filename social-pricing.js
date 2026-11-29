@@ -31,7 +31,7 @@
   const USD_ZAR_RATE = 17.3578;
   const USD_ZAR_RATE_SCALE = Math.round(USD_ZAR_RATE * 10000);
   const quantityLabel = (quantity, service) => number.format(quantity) + " " + service.toLowerCase();
-  const zarPriceCents = supplierCents => Math.floor((supplierCents * 3 * USD_ZAR_RATE_SCALE + 10000) / 20000);
+  const zarPriceCents = supplierCents => Math.floor((supplierCents * 2 * USD_ZAR_RATE_SCALE + 5000) / 10000);
   const sellingPrice = supplierCents => money.format(zarPriceCents(supplierCents) / 100);
   const platforms = document.getElementById("social-platforms");
   if (!platforms) return;

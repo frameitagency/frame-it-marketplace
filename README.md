@@ -28,7 +28,7 @@ Browsers block `fetch` on `file://`, so run `python3 -m http.server 8000` in thi
 
 ## Social package pricing
 
-The social package prices are based on the six supplied Twicsy screenshots. The source shows Instagram Followers, Likes, Views, and Premium Comments; TikTok Followers, Likes, and Views; and YouTube Subscribers, Likes, and Views. Only tiers and package quantities visible in the screenshots are listed. Supplier prices are stored in USD cents, converted at the 2026-11-29 reference mid-market rate of USD 1 = ZAR 17.3578, then increased by 50% and rounded to the nearest rand cent. A 50% markup means supplier price × 1.5; a literal 50% profit margin requires supplier cost × 2.
+The social package prices are based on the six supplied Twicsy screenshots. The source shows Instagram Followers, Likes, Views, and Premium Comments; TikTok Followers, Likes, and Views; and YouTube Subscribers, Likes, and Views. Only tiers and package quantities visible in the screenshots are listed. Supplier prices are stored in USD cents, converted at the 2026-11-29 reference mid-market rate of USD 1 = ZAR 17.3578, then doubled (100% markup) and rounded to the nearest rand cent. Doubling the supplier cost is a 100% markup and gives a 50% gross margin before other costs.
 
 ## Notes
 - The marketplace never transfers repositories or grants GitHub access. Handover is manual.
