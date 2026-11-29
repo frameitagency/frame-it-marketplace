@@ -26,6 +26,10 @@ Static site: HTML, CSS and JavaScript only. No build step, database, payments or
 ## Test locally
 Browsers block `fetch` on `file://`, so run `python3 -m http.server 8000` in this folder and open http://localhost:8000.
 
+## Social package pricing
+
+The social package prices are based on the three supplied Twicsy screenshots. Supplier prices are in USD cents and the storefront displays supplier price × 1.5, rounded to the nearest cent (half up). This is a 50% markup. A literal 50% profit margin requires a selling price of supplier cost × 2. The screenshots show YouTube Standard and Premium packages; no YouTube VIP packages are listed because none were visible in the source.
+
 ## Notes
 - The marketplace never transfers repositories or grants GitHub access. Handover is manual.
 - Preview opens `preview.html`, which frames the live demo under a bar with a back link, "Open demo alone" and Buy. If a demo ever refuses to be framed, use "Open demo alone".

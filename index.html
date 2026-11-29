@@ -11,13 +11,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=20261127-gumroad">
+<link rel="stylesheet" href="social-pricing.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap bar">
   <a class="logo" href="#home" aria-label="Frame It Agency home">F<i>.</i>I<i>.</i>A</a>
   <button id="burger" class="burger" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span></button>
-  <nav id="nav" aria-label="Main"><a href="#home">Home</a><a href="#browse">Browse Websites</a><a href="#how">How It Works</a><a href="#about">About Us</a><a href="#contact">Contact</a><a class="gumroad-nav" href="https://frameit.gumroad.com" target="_blank" rel="noopener">Gumroad Store</a><a class="btn sm" data-wa href="#">WhatsApp</a></nav>
+  <nav id="nav" aria-label="Main"><a href="#home">Home</a><a href="#browse">Browse Websites</a><a href="#social-services">Social Packages</a><a href="#how">How It Works</a><a href="#about">About Us</a><a href="#contact">Contact</a><a class="gumroad-nav" href="https://frameit.gumroad.com" target="_blank" rel="noopener">Gumroad Store</a><a class="btn sm" data-wa href="#">WhatsApp</a></nav>
 </div></header>
 <main id="main">
 <section id="home" class="hero"><div class="herobg"><div class="wrap hgrid">
@@ -31,6 +32,8 @@
 <section class="sec"><div class="wrap"><div class="head"><h2>Featured websites</h2><a class="more" href="#browse">See all designs &rarr;</a></div><div id="featured" class="grid"></div></div></section>
 
 <section id="categories" class="sec alt"><div class="wrap"><h2>Find a design for your trade</h2><div id="cats" class="cats"></div></div></section>
+
+<section id="social-services" class="sec social-pricing"><div class="wrap"><div class="social-pricing__intro"><p class="eyebrow">Social media packages</p><h2>Grow your audience</h2><p class="lead">Choose a platform, service and package tier to compare the available quantities and prices.</p></div><div id="social-platforms" class="social-platforms"><p class="social-loading">Loading social packages…</p></div><p class="social-pricing__note">Prices shown include a 50% markup on the supplier price.</p></div></section>
 
 <section id="browse" class="sec"><div class="wrap"><h2>Browse websites</h2>
   <div class="tools"><label class="sr" for="q">Search websites</label><input id="q" type="search" placeholder="Search websites, e.g. salon" autocomplete="off">
@@ -57,5 +60,5 @@
   <dl class="info"><dt>Email</dt><dd id="email"></dd><dt>Location</dt><dd id="loc"></dd><dt>Social</dt><dd id="social" class="social"></dd></dl></div></section>
 </main>
 <footer><div class="wrap"><strong>FRAME IT AGENCY</strong><span>Your business. Your website. Your online presence.</span><span>&copy; <span id="year"></span></span></div></footer>
-<script src="site.config.js"></script><script src="common.js"></script><script src="app.js"></script>
+<script src="site.config.js"></script><script src="common.js"></script><script src="app.js"></script><script src="social-pricing.js"></script>
 </body></html>

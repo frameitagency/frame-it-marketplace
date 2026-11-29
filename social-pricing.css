@@ -1,0 +1,29 @@
+.social-pricing{background:var(--soft)}
+.social-pricing__intro{max-width:48rem;margin-bottom:2rem}
+.social-pricing__intro .lead{margin-bottom:0}
+.social-platforms{display:grid;gap:1rem}
+.social-platform,.social-service,.social-tier{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden}
+.social-platform{border-color:#000}
+.social-platform summary{display:flex;justify-content:space-between;align-items:center;gap:1rem;cursor:pointer;list-style:none}
+.social-platform summary::-webkit-details-marker{display:none}
+.social-platform summary:after{content:"+";font:400 1.5rem/1 "Instrument Sans",sans-serif;color:var(--ct);margin-left:.5rem}
+.social-platform[open]>summary:after,.social-service[open]>summary:after,.social-tier[open]>summary:after{content:"−"}
+.social-platform__summary{padding:1.1rem 1.4rem;background:#000;color:#fff}
+.social-platform__name{font:400 1.65rem/1.2 "Instrument Serif",Georgia,serif}
+.social-platform__count{font-size:.85rem;color:var(--mut);white-space:nowrap}
+.social-platform__summary .social-platform__count{color:#ddd;margin-left:auto}
+.social-platform__content{display:grid;gap:.75rem;padding:1rem}
+.social-service__summary{padding:.85rem 1rem;font-weight:600}
+.social-service__content{padding:0 1rem 1rem;display:grid;gap:.65rem}
+.social-tier__summary{padding:.75rem 1rem;background:var(--soft);font-weight:600}
+.social-tier__content{padding:.75rem 0 0}
+.social-packages{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:.55rem}
+.social-package{display:flex;justify-content:space-between;align-items:center;gap:.75rem;text-align:left;border:1px solid var(--line);border-radius:10px;background:#fff;padding:.8rem .9rem;font:500 .92rem "Instrument Sans",sans-serif;color:#000;cursor:pointer;transition:border-color .15s,background .15s,transform .15s}
+.social-package:hover{border-color:var(--ct);transform:translateY(-1px)}
+.social-package[aria-pressed=true]{border-color:#000;background:#fff4ec;box-shadow:inset 0 0 0 1px #000}
+.social-package__quantity{font-weight:500}
+.social-package__price{font-weight:600;white-space:nowrap}
+.social-selection{min-height:1.5em;margin:.75rem 0 0;color:var(--mut);font-size:.9rem}
+.social-pricing__note{margin:1rem 0 0;color:var(--mut);font-size:.9rem}
+.social-loading{padding:1rem;border:1px solid var(--line);border-radius:12px;background:#fff}
+@media(max-width:560px){.social-platform__summary{padding:1rem}.social-platform__name{font-size:1.45rem}.social-platform__content{padding:.65rem}.social-service__content{padding:0 .65rem .75rem}.social-package{padding:.75rem;font-size:.87rem}}
