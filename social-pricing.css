@@ -1,7 +1,7 @@
 .social-pricing{background:var(--soft)}
 .social-pricing__intro{max-width:48rem;margin-bottom:2rem}
 .social-pricing__intro .lead{margin-bottom:0}
-.social-platforms{display:grid;gap:1rem}
+.social-platforms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:1rem}
 .social-platform,.social-service,.social-tier{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden}
 .social-platform{border-color:#000}
 .social-platform summary{display:flex;justify-content:space-between;align-items:center;gap:1rem;cursor:pointer;list-style:none}
@@ -29,3 +29,5 @@
 @media(max-width:560px){.social-platform__summary{padding:1rem}.social-platform__name{font-size:1.45rem}.social-platform__content{padding:.65rem}.social-service__content{padding:0 .65rem .75rem}.social-package{padding:.75rem;font-size:.87rem}}
 .social-whatsapp{margin-top:.6rem;align-self:flex-start}
 .social-whatsapp:disabled{opacity:.45;cursor:not-allowed}
+
+@media(max-width:640px){.social-platforms{grid-template-columns:minmax(0,1fr)}}
