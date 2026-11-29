@@ -27,20 +27,22 @@
   ];
   const number = new Intl.NumberFormat("en-US");
   const FI = window.FI;
-  const money = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" });
+  const money = new Intl.NumberFormat("en-ZA", { style: "currency", currency: "ZAR" });
+  const USD_ZAR_RATE = 17.3578;
+  const USD_ZAR_RATE_SCALE = Math.round(USD_ZAR_RATE * 10000);
   const quantityLabel = (quantity, service) => number.format(quantity) + " " + service.toLowerCase();
-  const sellingCents = supplierCents => Math.floor((supplierCents * 3 + 1) / 2);
-  const sellingPrice = supplierCents => money.format(sellingCents(supplierCents) / 100);
+  const zarPriceCents = supplierCents => Math.floor((supplierCents * 3 * USD_ZAR_RATE_SCALE + 10000) / 20000);
+  const sellingPrice = supplierCents => money.format(zarPriceCents(supplierCents) / 100);
   const platforms = document.getElementById("social-platforms");
   if (!platforms) return;
   platforms.innerHTML = catalog.map(platform =>
-    '<details class="social-platform"><summary class="social-platform__summary"><span class="social-platform__name">' + platform.platform + '</span><span class="social-platform__count">' + platform.services.length + (platform.services.length === 1 ? " service" : " services") + '</span></summary><div class="social-platform__content">' +
+    '<details class="social-platform" open><summary class="social-platform__summary"><span class="social-platform__name">' + platform.platform + '</span><span class="social-platform__count">' + platform.services.length + (platform.services.length === 1 ? " service" : " services") + '</span></summary><div class="social-platform__content">' +
     platform.services.map(service =>
       '<details class="social-service"><summary class="social-service__summary"><span>' + service.name + '</span><span class="social-platform__count">' + service.tiers.length + (service.tiers.length === 1 ? " tier" : " tiers") + '</span></summary><div class="social-service__content">' +
       service.tiers.map(tier =>
         '<details class="social-tier"><summary class="social-tier__summary"><span>' + tier.name + '</span><span class="social-platform__count">' + tier.packages.length + (tier.packages.length === 1 ? " package" : " packages") + '</span></summary><div class="social-tier__content"><div class="social-packages">' +
         tier.packages.map(item =>
-          '<button type="button" class="social-package" aria-pressed="false" data-quantity="' + item[0] + '" data-platform="' + platform.platform + '" data-service="' + service.name + '" data-tier="' + tier.name + '" data-price-cents="' + sellingCents(item[1]) + '"><span class="social-package__quantity">' + quantityLabel(item[0], service.name) + '</span><span class="social-package__price">' + sellingPrice(item[1]) + '</span></button>'
+          '<button type="button" class="social-package" aria-pressed="false" data-quantity="' + item[0] + '" data-platform="' + platform.platform + '" data-service="' + service.name + '" data-tier="' + tier.name + '" data-price-cents="' + zarPriceCents(item[1]) + '"><span class="social-package__quantity">' + quantityLabel(item[0], service.name) + '</span><span class="social-package__price">' + sellingPrice(item[1]) + '</span></button>'
         ).join("") +
         '</div><p class="social-selection" aria-live="polite">Select a package to highlight your choice.</p><button type="button" class="social-whatsapp btn" disabled>Send selected package to WhatsApp</button></div></details>'
       ).join("") +
