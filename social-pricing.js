@@ -16,6 +16,7 @@
     ]}]}
   ];
   const number = new Intl.NumberFormat("en-US");
+  const FI = window.FI;
   const money = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" });
   const quantityLabel = (quantity, service) => number.format(quantity) + " " + service.toLowerCase();
   const sellingCents = supplierCents => Math.floor((supplierCents * 3 + 1) / 2);
@@ -29,20 +30,30 @@
       service.tiers.map(tier =>
         '<details class="social-tier"><summary class="social-tier__summary"><span>' + tier.name + '</span><span class="social-platform__count">' + tier.packages.length + (tier.packages.length === 1 ? " package" : " packages") + '</span></summary><div class="social-tier__content"><div class="social-packages">' +
         tier.packages.map(item =>
-          '<button type="button" class="social-package" aria-pressed="false" data-quantity="' + item[0] + '" data-service="' + service.name + '" data-tier="' + tier.name + '" data-price-cents="' + sellingCents(item[1]) + '"><span class="social-package__quantity">' + quantityLabel(item[0], service.name) + '</span><span class="social-package__price">' + sellingPrice(item[1]) + '</span></button>'
+          '<button type="button" class="social-package" aria-pressed="false" data-quantity="' + item[0] + '" data-platform="' + platform.platform + '" data-service="' + service.name + '" data-tier="' + tier.name + '" data-price-cents="' + sellingCents(item[1]) + '"><span class="social-package__quantity">' + quantityLabel(item[0], service.name) + '</span><span class="social-package__price">' + sellingPrice(item[1]) + '</span></button>'
         ).join("") +
-        '</div><p class="social-selection" aria-live="polite">Select a package to highlight your choice.</p></div></details>'
+        '</div><p class="social-selection" aria-live="polite">Select a package to highlight your choice.</p><button type="button" class="social-whatsapp btn" disabled>Send selected package to WhatsApp</button></div></details>'
       ).join("") +
       '</div></details>'
     ).join("") +
     '</div></details>'
   ).join("");
   platforms.addEventListener("click", event => {
+    const whatsappButton = event.target.closest(".social-whatsapp");
+    if (whatsappButton) {
+      const selected = whatsappButton.closest(".social-tier").querySelector('.social-package[aria-pressed="true"]');
+      if (!selected || !FI || typeof FI.wa !== "function") return;
+      const price = money.format(Number(selected.dataset.priceCents) / 100);
+      const message = "Hello Frame It Agency. I'd like to order " + selected.dataset.platform + " " + selected.dataset.service + " — " + selected.dataset.tier + ", " + quantityLabel(Number(selected.dataset.quantity), selected.dataset.service) + " for " + price + ". Please help me with the order.";
+      window.open(FI.wa(message), "_blank", "noopener,noreferrer");
+      return;
+    }
     const button = event.target.closest(".social-package");
     if (!button) return;
     const tier = button.closest(".social-tier");
     tier.querySelectorAll(".social-package").forEach(option => option.setAttribute("aria-pressed", String(option === button)));
     const price = money.format(Number(button.dataset.priceCents) / 100);
     tier.querySelector(".social-selection").textContent = "Selected: " + quantityLabel(Number(button.dataset.quantity), button.dataset.service) + " · " + button.dataset.tier + " · " + price;
+    tier.querySelector(".social-whatsapp").disabled = false;
   });
 })();

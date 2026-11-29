@@ -27,3 +27,5 @@
 .social-pricing__note{margin:1rem 0 0;color:var(--mut);font-size:.9rem}
 .social-loading{padding:1rem;border:1px solid var(--line);border-radius:12px;background:#fff}
 @media(max-width:560px){.social-platform__summary{padding:1rem}.social-platform__name{font-size:1.45rem}.social-platform__content{padding:.65rem}.social-service__content{padding:0 .65rem .75rem}.social-package{padding:.75rem;font-size:.87rem}}
+.social-whatsapp{margin-top:.6rem;align-self:flex-start}
+.social-whatsapp:disabled{opacity:.45;cursor:not-allowed}
