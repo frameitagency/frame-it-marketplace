@@ -28,7 +28,7 @@ Browsers block `fetch` on `file://`, so run `python3 -m http.server 8000` in thi
 
 ## Social package pricing
 
-The social package prices are based on the three supplied Twicsy screenshots. Supplier prices are in USD cents and the storefront displays supplier price × 1.5, rounded to the nearest cent (half up). This is a 50% markup. A literal 50% profit margin requires a selling price of supplier cost × 2. The screenshots show YouTube Standard and Premium packages; no YouTube VIP packages are listed because none were visible in the source.
+The social package prices are based on the six supplied Twicsy screenshots. The source shows Instagram Followers, Likes, Views, and Premium Comments; TikTok Followers, Likes, and Views; and YouTube Subscribers, Likes, and Views. Only tiers and package quantities visible in the screenshots are listed. Supplier prices are stored in USD cents, and the storefront displays supplier price × 1.5, rounded to the nearest cent (half up). This is a 50% markup. A literal 50% profit margin requires a selling price of supplier cost × 2. No YouTube VIP or TikTok/YouTube Comments packages are shown in the screenshots.
 
 ## Notes
 - The marketplace never transfers repositories or grants GitHub access. Handover is manual.
