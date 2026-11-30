@@ -378,7 +378,7 @@ nav a.gumroad-nav:hover{color:#7b3009}
     linear-gradient(100deg,rgba(248,244,236,.94) 0%,rgba(248,244,236,.80) 48%,rgba(248,244,236,.34) 100%);
 }
 .hero .htext::before{
-  content:"✦  MERRY & BRIGHT  ✦";
+  content:"MERRY & BRIGHT";
   display:inline-flex;
   align-items:center;
   justify-content:center;
