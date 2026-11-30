@@ -343,3 +343,69 @@ nav a.gumroad-nav:hover{color:#7b3009}
     background:linear-gradient(180deg,rgba(248,244,236,.92),rgba(248,244,236,.58));
   }
 }
+
+
+/* Christmas polish for the navbar and hero */
+.top{isolation:isolate}
+.top::after{
+  content:"";
+  position:absolute;
+  z-index:2;
+  left:0;right:0;bottom:-8px;
+  height:14px;
+  pointer-events:none;
+  background:
+    radial-gradient(5px 5px at 7% 76%,#b83f3a 96%,transparent 100%),
+    radial-gradient(5px 5px at 20% 52%,#e4bd6d 96%,transparent 100%),
+    radial-gradient(5px 5px at 34% 75%,#f4e6bf 96%,transparent 100%),
+    radial-gradient(5px 5px at 49% 48%,#b83f3a 96%,transparent 100%),
+    radial-gradient(5px 5px at 64% 75%,#e4bd6d 96%,transparent 100%),
+    radial-gradient(5px 5px at 79% 51%,#f4e6bf 96%,transparent 100%),
+    radial-gradient(5px 5px at 93% 74%,#b83f3a 96%,transparent 100%),
+    linear-gradient(178deg,transparent 36%,#c8a65d 39%,#c8a65d 43%,transparent 46%);
+}
+.hero .herobg{
+  background:
+    radial-gradient(ellipse at 88% 12%,rgba(255,255,255,.92) 0,rgba(255,255,255,0) 34%),
+    linear-gradient(120deg,#f5f0e7 0%,#f8eee5 58%,#f1e4d6 100%);
+}
+.hero .herobg::after{
+  background:
+    radial-gradient(circle at 8% 14%,rgba(184,63,58,.12) 0 2px,transparent 3px),
+    radial-gradient(circle at 91% 20%,rgba(200,166,93,.28) 0 3px,transparent 4px),
+    radial-gradient(circle at 8% 82%,rgba(200,166,93,.24) 0 3px,transparent 4px),
+    radial-gradient(circle at 95% 76%,rgba(184,63,58,.12) 0 2px,transparent 3px),
+    linear-gradient(100deg,rgba(248,244,236,.94) 0%,rgba(248,244,236,.80) 48%,rgba(248,244,236,.34) 100%);
+}
+.hero .htext::before{
+  content:"✦  MERRY & BRIGHT  ✦";
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  margin:0 0 1.35rem;
+  padding:.48rem .9rem;
+  border:1px solid rgba(184,63,58,.3);
+  border-radius:999px;
+  background:rgba(255,253,248,.72);
+  color:#a63833;
+  font:600 .72rem/1.2 "Instrument Sans",sans-serif;
+  letter-spacing:.16em;
+}
+.hero h1 span{
+  text-decoration:underline;
+  text-decoration-color:rgba(200,166,93,.62);
+  text-decoration-thickness:3px;
+  text-underline-offset:.13em;
+  text-decoration-skip-ink:none;
+}
+.hero .heroimg{filter:drop-shadow(0 25px 30px rgba(47,40,27,.22))}
+@media(max-width:820px){
+  .top::after{height:12px;bottom:-7px}
+  .hero .htext::before{margin-bottom:1rem;font-size:.66rem}
+  .hero .herobg::after{
+    background:
+      radial-gradient(circle at 8% 8%,rgba(184,63,58,.11) 0 2px,transparent 3px),
+      radial-gradient(circle at 92% 12%,rgba(200,166,93,.24) 0 3px,transparent 4px),
+      linear-gradient(180deg,rgba(248,244,236,.91),rgba(248,244,236,.52));
+  }
+}
