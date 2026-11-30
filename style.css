@@ -633,3 +633,11 @@ nav a.gumroad-nav:hover{color:#7b3009}
   .top nav{background:#fff!important}
   .hero .herobg{background:linear-gradient(155deg,#fff 0%,#fff8f8 55%,#fff0f1 100%)!important}
 }
+
+/* Hero photo without a card or frame */
+.hero .heroimg{
+  border:0!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+}
