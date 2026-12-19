@@ -1,0 +1,1 @@
+window.FASTGLOW_CONFIG={storeName:"FastGlow Cosmetics",currency:"ZAR",locale:"en-ZA",whatsappNumber:"",email:"",paymentUrl:"",googleSheetCsvUrl:""};
